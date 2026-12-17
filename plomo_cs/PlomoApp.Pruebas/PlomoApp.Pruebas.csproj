@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>PlomoApp.Pruebas</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.*" />
+    <PackageReference Include="ExcelDataReader" Version="3.7.0" />
+  </ItemGroup>
+
+  <!-- Reutiliza el código de reglas y datos del proyecto principal (sin ventanas). -->
+  <ItemGroup>
+    <Compile Include="..\PlomoApp\Modelos.cs" Link="Modelos.cs" />
+    <Compile Include="..\PlomoApp\Parametros.cs" Link="Parametros.cs" />
+    <Compile Include="..\PlomoApp\Direccion.cs" Link="Direccion.cs" />
+    <Compile Include="..\PlomoApp\Db.cs" Link="Db.cs" />
+    <Compile Include="..\PlomoApp\Repo.cs" Link="Repo.cs" />
+    <Compile Include="..\PlomoApp\RepoOperativo.cs" Link="RepoOperativo.cs" />
+    <Compile Include="..\PlomoApp\Servicio.cs" Link="Servicio.cs" />
+    <Compile Include="..\PlomoApp\ServicioOperativo.cs" Link="ServicioOperativo.cs" />
+    <Compile Include="..\PlomoApp\ModelosNomina.cs" Link="ModelosNomina.cs" />
+    <Compile Include="..\PlomoApp\RepoNomina.cs" Link="RepoNomina.cs" />
+    <Compile Include="..\PlomoApp\ServicioNomina.cs" Link="ServicioNomina.cs" />
+    <Compile Include="..\PlomoApp\ServicioRentabilidad.cs" Link="ServicioRentabilidad.cs" />
+    <Compile Include="..\PlomoApp\Exportador.cs" Link="Exportador.cs" />
+    <Compile Include="..\PlomoApp\LectorTabular.cs" Link="LectorTabular.cs" />
+    <Compile Include="..\PlomoApp\ServicioImportacion.cs" Link="ServicioImportacion.cs" />
+  </ItemGroup>
+
+</Project>
